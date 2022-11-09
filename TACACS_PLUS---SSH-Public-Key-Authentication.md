@@ -9,7 +9,7 @@ it suites RFC8907 with a minimum of changes, and the spec below is just about
 I grant the BCP78 rights to the IETF Trust and I'd appreciate if this approach
 would end up in an RfC.
 
-`tac_plus-ng` will support `TAC_PLUS_AUTHEN_TYPE_SSHKEY` if compiled with the `TPNG_EXPERIMENTAL` flag set.
+`tac_plus-ng` will support `TAC_PLUS_AUTHEN_TYPE_SSHKEY` if compiled with the `TPNG_EXPERIMENTAL` flag set. The `tac_akc.pl` script, which is part of the GIT too, provides a suitable `AuthorizedKeysCommand` for OpenSSH, as a proof of concept. 
 
 -- Marc Huber <Marc.Huber@web.de>
 ***
