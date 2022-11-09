@@ -13,7 +13,7 @@ would end up in an RfC.
 
 -- Marc Huber <Marc.Huber@web.de>
 ***
-# TACACS SSH Public Key Authentication
+# TACACS+ SSH Public Key Authentication
 
 The basic motivation behind this is that some vendors support public key SSH
 authentication on devices, but only with locally stored public keys (or key
