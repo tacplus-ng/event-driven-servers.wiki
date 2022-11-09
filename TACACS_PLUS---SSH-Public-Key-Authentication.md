@@ -6,7 +6,7 @@ Please note that this protocol extension is not a standard by itself. However,
 it suites RFC8907 with a minimum of changes, and the spec below is just about
 50 lines of text.
 
-I grant the BCP78 rights to the IETF Trust and I'd appreciate if this approach
+I grant the BCP78/BCP79 (or whatever is required) rights to the IETF and I'd appreciate if this approach
 would end up in an RfC.
 
 `tac_plus-ng` fully supports `TAC_PLUS_AUTHEN_TYPE_SSHKEY`. Also, the `tac_akc.pl` script, which is part of the GIT too, provides a suitable `AuthorizedKeysCommand` for OpenSSH, as a proof of concept. 
