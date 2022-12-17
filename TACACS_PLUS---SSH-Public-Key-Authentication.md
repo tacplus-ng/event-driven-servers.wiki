@@ -37,7 +37,7 @@ The "5.4.2. Common Authentication Flows" section of RFC8907 is augmented:
 >    REPLY. The START packet MUST contain a username and the data field MUST
 >    contain the SSH client's SSH public hash (fingerprint).  The REPLY from
 >    the daemon MUST be either a PASS, FAIL or ERROR.  In case of a PASS,
->    the data field of the reponse SHOULD contain the public key that matches
+>    the data field of the response SHOULD contain the public key that matches
 >    the SSH public hash. The TACACS+ client SHOULD match that key against
 >    the SSH key public key and permit access only if there's no match.
 
