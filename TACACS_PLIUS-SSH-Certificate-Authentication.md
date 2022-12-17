@@ -33,8 +33,10 @@ The "5.4.2. Common Authentication Flows" section of RFC8907 is augmented:
 >
 >    The entire exchange MUST consist of a single START packet and a single
 >    REPLY. The START packet MUST contain a username and the data field MUST
->    contain the SSH client's certificate key-id. The REPLY from
->    the daemon MUST be either a PASS, FAIL or ERROR.
+>    contain the SSH client's certificate key-id. The REPLY from the daemon
+>    MUST be either a PASS, FAIL or ERROR. In case of a PASS, the data field
+>    of the response SHOULD contain AuthorizedPrincipalsFile (see the sshd
+>    man page for details) compatible output.
 
 # Authorization and Accounting
 For Authorization and Accounting, the authen_method
