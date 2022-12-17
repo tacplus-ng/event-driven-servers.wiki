@@ -39,7 +39,7 @@ The "5.4.2. Common Authentication Flows" section of RFC8907 is augmented:
 >    the daemon MUST be either a PASS, FAIL or ERROR.  In case of a PASS,
 >    the data field of the response SHOULD contain the public key that matches
 >    the SSH public hash. The TACACS+ client SHOULD match that key against
->    the SSH key public key and permit access only if there's no match.
+>    the SSH key public key and permit access only if there's a match.
 
 ## SSH public key format
 
