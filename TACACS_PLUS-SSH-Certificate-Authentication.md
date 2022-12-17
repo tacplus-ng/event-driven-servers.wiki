@@ -19,7 +19,7 @@ The basic motivation behind this is that certificate based authentication is des
 
 The proposed solution to this issue is:
 
-A new authen_type value is required to support SSH PK authentication:
+A new authen_type value is required to support SSH User Certificate authentication:
 
 `   TAC_PLUS_AUTHEN_TYPE_SSHCERT := 0x09`
 
