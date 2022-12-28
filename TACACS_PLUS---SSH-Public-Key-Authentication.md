@@ -62,7 +62,9 @@ Examples:
 
 # Authorization and Accounting
 For Authorization and Accounting, the authen_method
+
 `   TAC_PLUS_AUTHEN_METH_TACACSPLUS`
+
 MUST be used.
 
 ***
