@@ -40,7 +40,9 @@ The "5.4.2. Common Authentication Flows" section of RFC8907 is augmented:
 
 # Authorization and Accounting
 For Authorization and Accounting, the authen_method
+
 `   TAC_PLUS_AUTHEN_METH_TACACSPLUS`
+
 MUST be used.
 
 ***
