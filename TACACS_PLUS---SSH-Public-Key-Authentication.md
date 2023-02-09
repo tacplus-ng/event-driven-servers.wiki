@@ -43,8 +43,7 @@ The "5.4.2. Common Authentication Flows" section of RFC8907 is augmented:
 
 ## SSH public key format
 
-The public key file format MUST conforms to either RFC4716 or the OpenSSH AUTHORIZED_KEYS
-FILE FORMAT.
+The public key format MUST be in RFC4716 format.
 
 ## SSH public key hash format
 
