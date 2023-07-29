@@ -1,3 +1,18 @@
+Just skip this, it's a bad idea.
+
+A way better move would be to implement [RfC 7055: A GSS-API Mechanism for the Extensible Authentication Protocol](https://www.rfc-editor.org/rfc/rfc7055.html) for SSH and let SSHD forward the EAP packets to an EAP-capable TACACS+ server. TACACS+ packet sizes should be large enough to encapsulate EAP (it's just the AUTHEN START packet that's somewhat limited, but it would be large enough for the first EAP message).
+
+That's basically pretty similar to
+[RADIUS Extension for Certificate-based SSH Authentication](https://www.ietf.org/archive/id/draft-vishwakarma-opsawg-ssh-cert-radius-02.html)
+
+Alas, as an after-hours programmer I can't handle that.
+
+
+Old text below.
+
+----8<---- CUT HERE ----8<----
+
+
 This is a logical extension of the current TACACS+ standard. This document
 isn't well-formatted, and there's likely an issue with referring OpenSSH
 formats that aren't covered by an RfC.
