@@ -1,14 +1,16 @@
-Just skip this, it's a bad idea.
+_In retrospect, the original proposal looks like a bad idea, even if it look trivial to implement._
 
-A way better move would be to implement [RfC 7055: A GSS-API Mechanism for the Extensible Authentication Protocol](https://www.rfc-editor.org/rfc/rfc7055.html) for SSH and let SSHD forward the EAP packets to an EAP-capable TACACS+ server. TACACS+ packet sizes should be large enough to encapsulate EAP (it's just the AUTHEN START packet that's somewhat limited, but it would be large enough for the first EAP message).
+A way better move would be to implement [RfC 7055: A GSS-API Mechanism for the Extensible Authentication Protocol](https://www.rfc-editor.org/rfc/rfc7055.html) for SSH and let SSHD forward the EAP packets to an EAP-capable TACACS+ server. TACACS+ packet sizes should be large enough to encapsulate EAP (it's just the AUTHEN START packet that's somewhat limited, but it would be large enough for either a first EAP message or to trigger the Authenticator to send an ID request).
 
 That's basically pretty similar to
-[RADIUS Extension for Certificate-based SSH Authentication](https://www.ietf.org/archive/id/draft-vishwakarma-opsawg-ssh-cert-radius-02.html)
+[RADIUS Extension for Certificate-based SSH Authentication](https://www.ietf.org/archive/id/draft-vishwakarma-opsawg-ssh-cert-radius-02.html), please have a look at the [OPSAWG mail archive](https://mailarchive.ietf.org/arch/browse/opsawg/?so=subject&q=vishwakarma) for details.
 
-Alas, as an after-hours programmer I can't handle that.
+Mapping EAP packets to TACACS+ should be trivial (T+ FLAGS <=> EAP Code, T+ Data/Data length <=> EAP Data/Data length), and the Identifier can either be ignored or derived from the T+ session ID.
+
+Alas, as an after-hours programmer I likely can't handle that. Reverse-engineering undocumented APIs is just too time consuming.
 
 
-Old text below.
+_Old text below._
 
 ----8<---- CUT HERE ----8<----
 
