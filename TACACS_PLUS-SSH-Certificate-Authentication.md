@@ -7,7 +7,7 @@ That's basically pretty similar to
 
 Mapping EAP packets to TACACS+ should be trivial (T+ FLAGS <=> EAP Code, T+ Data/Data length <=> EAP Data/Data length), and the Identifier can either be ignored or derived from the T+ session ID.
 
-Alas, as an after-hours programmer I likely can't handle that. Reverse-engineering undocumented APIs is just too time consuming.
+Alas, as an after-hours programmer I likely can't handle that.
 
 
 _Old text below._
