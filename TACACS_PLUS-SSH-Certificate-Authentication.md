@@ -1,12 +1,11 @@
 _In retrospect, the original proposal looks like a bad idea, even if it look trivial to implement.
 
-A way better move would be to implement [RfC 7055: A GSS-API Mechanism for the Extensible Authentication Protocol](https://www.rfc-editor.org/rfc/rfc7055.html) for SSH and let SSHD forward the EAP packets to an EAP-capable TACACS+ server. TACACS+ packet sizes should be large enough to encapsulate EAP (it's just the AUTHEN START packet that's somewhat limited, but it would only be needed to trigger the Authenticator to send an ID request, the other AUTHEN packet types come with a maximum length that perfectly fits the maximum length of an EAP packet).
+A way better move would be to use [RfC 7055: A GSS-API Mechanism for the Extensible Authentication Protocol](https://www.rfc-editor.org/rfc/rfc7055.html) for SSH and let SSHD forward the EAP packets to an EAP-capable TACACS+ server. TACACS+ packet sizes should be large enough to encapsulate EAP (it's just the AUTHEN START packet that's somewhat limited, but it would only be needed to trigger the Authenticator to send an ID request, the other AUTHEN packet types come with a maximum length that perfectly fits the maximum length of an EAP packet).
 
 That's basically pretty similar to
-[RADIUS Extension for Certificate-based SSH Authentication](https://www.ietf.org/archive/id/draft-vishwakarma-opsawg-ssh-cert-radius-02.html), please have a look at the [OPSAWG mail archive](https://mailarchive.ietf.org/arch/browse/opsawg/?so=subject&q=vishwakarma) for details.
+[RADIUS Extension for Certificate-based SSH Authentication](https://www.ietf.org/archive/id/draft-vishwakarma-opsawg-ssh-cert-radius-02.html), please have a look at the [OPSAWG mail archive](https://mailarchive.ietf.org/arch/browse/opsawg/?so=subject&q=vishwakarma) for discussion details.
 
-Alas, as an after-hours programmer I likely can't handle that.
-
+Quite a lot of that code actually exists: [Moonshot](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A3=ind1105&L=MOONSHOT-COMMUNITY&E=base64&P=42244&B=--Apple-Mail-9-731528599&T=application%2Fpdf;%20name=%22MoonshotTerena2011.pdf%22&N=MoonshotTerena2011.pdf) provides a GSS-API implementation, and moving that on to TACACS+ looks viable.
 
 _Old text below._
 
