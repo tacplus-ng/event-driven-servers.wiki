@@ -2,7 +2,7 @@
 
 In earlier times, performing an authentication was close to zero-delay. You'd just ask your local authentication service to validate a password and got an instant reply.
 
-Times have changed, and the "local service" might now be augmented by a "cloud service" that requires some secondary user interaction, e.g. by confirming some push message on a mobile device.
+Times have changed, and the "local service" might now be augmented by a "cloud service" which requires some secondary user interaction, e.g. by confirming some push message on a mobile device.
 
 The original `external` module didn't consider that use case, and, while it has the capability of running multiple parallel child processes, the number of those processes is limited, giving unconfirmed cloud logins the chance to block these child processes.
 
