@@ -5,7 +5,7 @@ host demohost { tag = a,d,f }
 user demouser { tag = a,b,c member = readonly }
 
 ruleset {
-  rule { if (host.tag == user.tag) { if (group == readonly) profile = readonly permit }
+  rule { if (device.tag == user.tag) { if (group == readonly) profile = readonly permit }
 }
 ````
 
