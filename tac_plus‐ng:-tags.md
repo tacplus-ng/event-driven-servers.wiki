@@ -1,0 +1,12 @@
+Tags are recognized for both hosts and users. You can may use tags in scripts, and comparing host and user tags is straightforward:
+
+````
+host demohost { tag = a,d,f }
+user demouser { tag = a,b,c member = readonly }
+
+ruleset {
+  rule { if (host.tag == user.tag) { if (group == readonly) profile = readonly permit }
+}
+````
+
+Dynamic hosts, dynamic users and their associated tags can be set via a suitable MAVIS backend, so this comes quite close to database support.
