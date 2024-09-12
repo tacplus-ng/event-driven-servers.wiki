@@ -1,7 +1,7 @@
 Tags are recognized for both hosts and users. You can may use tags in scripts, and comparing host and user tags is straightforward:
 
 ````
-host demohost { tag = a,d,f }
+device demohost { tag = a,d,f }
 user demouser { tag = a,b,c member = readonly }
 
 ruleset {
