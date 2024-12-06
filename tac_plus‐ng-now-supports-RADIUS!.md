@@ -12,4 +12,9 @@ https://github.com/MarcJHuber/event-driven-servers/blob/master/tac_plus-ng/sampl
 
 for sample configurations.
 
-Alas, documentation currently isn't up to date.
+Alas, documentation currently isn't up to date. Summary for legacy RADIUS:
+* Add `listen { port = 1812 protocol = UDP }` to the `spawnd` section. Then, in the `tac_plus-ng` section:
+* Import a RADIUS dictionary. This is custom-made, any existing ones won't match. Have a look at [radius-dict.cfg](https://github.com/MarcJHuber/event-driven-servers/blob/master/tac_plus-ng/sample/radius-dict.cfg) for syntax, and extend it if needed.
+* Change configuration scripts to handle RADIUS. E.g., you can check with `if (aaa.protocol == tacacs)` for legacy TACACS+, and, likewise, `if (aaa.protocol == radius)` is a suitable condition for legacy RADIUS. RADIUS attributes can be queried via `radius[attribute]` syntax, e.g. `if (radius[Service-Type] ==  Administrative-User)`, and you can set response attributes using `set radius[attribute] = value`, e.g.: `set radius[cisco:Cisco-AVPair] = "shell:priv-lvl=15"`.
+
+Please note that all of this is still work in progress.
