@@ -1,4 +1,4 @@
-Early RADIUS/UDP and RADSEC/TLS PAP authentication support is available. This should be sufficient to grant administrative access to devices supporting RADIUS but not TACACS+.
+Early RADIUS/UDP and RADSEC/TLS **RADIUS PAP** authentication support is available. This should be sufficient to grant administrative access to devices supporting RADIUS but not TACACS+.
 
 See
 
