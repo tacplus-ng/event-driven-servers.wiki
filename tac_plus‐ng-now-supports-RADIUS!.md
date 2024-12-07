@@ -1,18 +1,18 @@
 Early RADIUS/UDP and RADSEC/TLS **RADIUS PAP** authentication support is available. This should be sufficient to grant administrative access to devices supporting RADIUS but not TACACS+.
 
-See
+Alas, documentation currently isn't up to date. See
 
-https://github.com/MarcJHuber/event-driven-servers/blob/master/tac_plus-ng/sample/radius-dict.cfg
+https://raw.githubusercontent.com/MarcJHuber/event-driven-servers/refs/heads/master/tac_plus-ng/sample/radius-dict.cfg
 
-https://github.com/MarcJHuber/event-driven-servers/blob/master/tac_plus-ng/sample/tac_plus-ng-radius.cfg
+https://raw.githubusercontent.com/MarcJHuber/event-driven-servers/refs/heads/master/tac_plus-ng/sample/tac_plus-ng-radius.cfg
 
-https://github.com/MarcJHuber/event-driven-servers/blob/master/tac_plus-ng/sample/tac_plus-ng-radsec.cfg
+https://raw.githubusercontent.com/MarcJHuber/event-driven-servers/refs/heads/master/tac_plus-ng/sample/tac_plus-ng-radius-mavis.cfg
 
-https://github.com/MarcJHuber/event-driven-servers/blob/master/tac_plus-ng/sample/tac_plus-ng-radius-mavis.cfg
+https://raw.githubusercontent.com/MarcJHuber/event-driven-servers/refs/heads/master/tac_plus-ng/sample/tac_plus-ng-radius-mavis.cfg
 
 for sample configurations.
 
-Alas, documentation currently isn't up to date. Summary for legacy RADIUS:
+Summary for legacy RADIUS:
 * Add `listen { port = 1812 protocol = UDP }` (and eventually a similar statement with `1813`, but sending accounting packets to 1812 works, too) to the `spawnd` section. Then, in the `tac_plus-ng` section:
 * Import a RADIUS dictionary. This is custom-made, any existing ones won't match. Have a look at [radius-dict.cfg](https://github.com/MarcJHuber/event-driven-servers/blob/master/tac_plus-ng/sample/radius-dict.cfg) for syntax, and extend it if needed.
 * Change configuration scripts to handle RADIUS. E.g., you can check with `if (aaa.protocol == tacacs)` for legacy TACACS+, and, likewise, `if (aaa.protocol == radius)` is a suitable condition for legacy RADIUS. RADIUS attributes can be queried via `radius[attribute]` syntax, e.g. `if (radius[Service-Type] ==  Administrative-User)`, and you can set response attributes using `set radius[attribute] = value`, e.g.: `set radius[cisco:Cisco-AVPair] = "shell:priv-lvl=15"`.
