@@ -16,6 +16,6 @@ Summary for legacy RADIUS:
 * Add `listen { port = 1812 protocol = UDP }` (and eventually a similar statement with `1813`, but sending accounting packets to 1812 works, too) to the `spawnd` section. Then, in the `tac_plus-ng` section:
 * Import a RADIUS dictionary. This is custom-made, any existing ones won't match. Have a look at [radius-dict.cfg](https://github.com/MarcJHuber/event-driven-servers/blob/master/tac_plus-ng/sample/radius-dict.cfg) for syntax, and extend it if needed.
 * Change configuration scripts to handle RADIUS. E.g., you can check with `if (aaa.protocol == tacacs)` for legacy TACACS+, and, likewise, `if (aaa.protocol == radius)` is a suitable condition for legacy RADIUS. RADIUS attributes can be queried via `radius[attribute]` syntax, e.g. `if (radius[Service-Type] ==  Administrative-User)`, and you can set response attributes using `set radius[attribute] = value`, e.g.: `set radius[cisco:Cisco-AVPair] = "shell:priv-lvl=15"`.
-* By default. the daemon accepts `tacacs`, `tacacss`, `radius` and `radsec` as supported protocols. You can limit this on a per-realm basis. Example: `aaa.procotols.allowed = tacacss,radsec`.
+* By default. the daemon accepts `tacacs`, `tacacss`, `radius` and `radsec` as supported protocols. You can limit this on a per-realm basis. Example: `aaa.procotol.allowed = tacacss,radsec`. Also, comparing `aaa.procotol.allowed` to the pre-defined values works.
 
 Please note that all of this is still work in progress.
