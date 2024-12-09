@@ -1,6 +1,6 @@
 Early RADIUS/UDP and RADSEC/TLS **RADIUS PAP** authentication support is available. PAP should be sufficient to grant administrative access to devices supporting RADIUS but not TACACS+.
 
-Alas, documentation currently isn't up to date. See
+See
 
 https://raw.githubusercontent.com/MarcJHuber/event-driven-servers/refs/heads/master/tac_plus-ng/sample/radius-dict.cfg
 
