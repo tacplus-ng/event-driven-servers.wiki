@@ -6,6 +6,8 @@ https://raw.githubusercontent.com/MarcJHuber/event-driven-servers/refs/heads/mas
 
 https://raw.githubusercontent.com/MarcJHuber/event-driven-servers/refs/heads/master/tac_plus-ng/sample/tac_plus-ng-radius.cfg
 
+https://raw.githubusercontent.com/MarcJHuber/event-driven-servers/refs/heads/master/tac_plus-ng/sample/tac_plus-ng-radsec.cfg
+
 https://raw.githubusercontent.com/MarcJHuber/event-driven-servers/refs/heads/master/tac_plus-ng/sample/tac_plus-ng-radius-mavis.cfg
 
 https://raw.githubusercontent.com/MarcJHuber/event-driven-servers/refs/heads/master/tac_plus-ng/sample/tac_plus-ng-radius-mavis.cfg
