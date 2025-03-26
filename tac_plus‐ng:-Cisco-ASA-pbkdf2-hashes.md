@@ -1,4 +1,4 @@
-tac_plus-ng now supports Cisco ASA pbkdf2 hashes, greatly simplifying the migration of local ASA remote access users to FTD:
+tac_plus-ng supports Cisco ASA pbkdf2 hashes, greatly simplifying the migration of locally defined ASA remote access users to FTD:
 
 ```
     user demo {
