@@ -1,4 +1,4 @@
-tac_plus-ng supports type 4, 5, 7, 8 and 9 IOS passwords:
+tac_plus-ng supports IOS type 4, 5, 7, 8 and 9 passwords:
 
 ```
     user demo {
