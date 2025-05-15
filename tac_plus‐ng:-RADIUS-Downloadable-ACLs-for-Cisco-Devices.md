@@ -17,8 +17,10 @@ In user context, you can then
     set radius[Cisco:Cisco-AVPair] = "ACS:CiscoSecure-Defined-ACL=${dacl:demoacl}"
 ```
 
-which will instruct the (Cisco) device to query for that ACL via RADIUS.
+which will instruct the device to query for that ACL via RADIUS.
 
 The device will see the  ``demoacl`` portion as something like ``#ACSACL#demoacl-12345678``, with ``12345678`` as hex version or checksum. 
 
 MAVIS support is there, too. One of the demo scripts (``mavis_tacplus-ng-demo-database.pl``) shows how to handle that.
+
+Tested with Cisco ASA, seemed to meet expectations.
