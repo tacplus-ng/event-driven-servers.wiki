@@ -19,7 +19,7 @@ In user context, you can then
 
 which will instruct the device to query for that ACL via RADIUS.
 
-The device will see the  ``demoacl`` portion as something like ``#ACSACL#demoacl-12345678``, with ``12345678`` as hex version or checksum. 
+The device will see the  ``demoacl`` portion as something like ``#ACSACL#demoacl-12345678``, with ``12345678`` being the manually set version number (``version = 12345678``) or the first 4 bytes of the ACL MD5 checksum in hex. 
 
 MAVIS support is there, too. One of the demo scripts (``mavis_tacplus-ng-demo-database.pl``) shows how to handle that.
 
