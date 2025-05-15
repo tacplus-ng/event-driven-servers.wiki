@@ -24,3 +24,5 @@ The device will see the  ``demoacl`` portion as something like ``#ACSACL#demoacl
 MAVIS support is there, too. One of the demo scripts (``mavis_tacplus-ng-demo-database.pl``) shows how to handle that.
 
 Tested with Cisco ASA, seemed to meet expectations.
+
+No syntax checking is done for the ``data`` argument. If you mess up on that then the device will likely reject the connection.
