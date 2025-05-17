@@ -3,6 +3,8 @@ Downloadable RADIUS ACLs are now supported, as a fresh-and-not-so-well-tested fe
 Downloadable ACL sample definition:
 ```
     dacl demoacl {
+        # prefix = "ip:inacl" # This is the default.
+        # version = 12345678  # This is explained somewhere below.  
         data = "
             deny ip host 10.0.0.0 any
             permit ip any any
