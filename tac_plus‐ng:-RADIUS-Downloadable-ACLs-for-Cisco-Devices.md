@@ -13,7 +13,7 @@ Downloadable ACL sample definition:
 ```
 
 
-In user context, you can then
+In user profile context, you can then
 
 ```
     set radius[Cisco:Cisco-AVPair] = "ACS:CiscoSecure-Defined-ACL=${dacl:demoacl}"
