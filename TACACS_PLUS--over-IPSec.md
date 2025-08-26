@@ -1,4 +1,4 @@
-As TACACS+-over-TLS is still not ready, TACACS+-over-IPSec might be worth to consider. It may or may not be supported on your Network Access Device.
+TACACS+-over-IPSec might be worth to consider for setups where TACACS+-over-TLS1.3 isn't supported.
 
 Strictly spoken, this isn't a TACACS+ feature, but just a matter of building a tunnel between your NAD and your server. For IOS-XE, you could just follow the Cisco [Configure ISE 3.3 Native IPSec to Secure NAD (IOS-XE) Communication](https://www.cisco.com/c/en/us/support/docs/security/identity-services-engine-33/220568-configure-ise-3-3-native-ipsec-to-secure.html) docs and complement it with, for example, a suitable [strongSwan](https://www.strongswan.org/) `/etc/swanctl/conf.d/your-switch-name.conf`:
 
