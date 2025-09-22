@@ -4,5 +4,5 @@ Pre-shared keys
 - Don't re-use RADIUS shared secrets ore TACACS+ keys.
 
 MAVIS modules
-- Consider setting the LDAP_MEMBEROF_REGEX and LDAP_MEMBEROF_FILTER environment variables.
+- In case of the LDAP backends, consider setting the LDAP_MEMBEROF_REGEX and LDAP_MEMBEROF_FILTER environment variables.
  
