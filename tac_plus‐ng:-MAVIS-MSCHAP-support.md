@@ -18,6 +18,5 @@ Sample configuration snippet:
     }
 
     ms-chap backend = mavis
-
 ```
 Actually, I don't have a suitable AD domain to test this, so this is not well tested and may or may not work for you.
