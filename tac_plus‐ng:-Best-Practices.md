@@ -5,10 +5,10 @@ TLS/DTLS
 - TLS only provides authentication. Use a (possibly and most likely custom) MAVIS backend for certificate validation.
 
 Pre-shared keys
-- Don't re-use RADIUS shared secrets or TACACS+ keys.
-
-MAVIS modules
-- In case of the LDAP backends, consider setting the LDAP_MEMBEROF_REGEX and LDAP_MEMBEROF_FILTER environment variables.
+- Don't reuse RADIUS shared secrets or TACACS+ keys.
 
 Passwords
 - Don't reuse passwords, especially not the clear-text ones (CHAP/MSCHAPv1/MSCHAPv2)
+
+MAVIS modules
+- In case of the LDAP backends, consider setting the LDAP_MEMBEROF_REGEX and LDAP_MEMBEROF_FILTER environment variables.
