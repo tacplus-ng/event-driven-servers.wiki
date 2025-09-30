@@ -2,7 +2,7 @@ _This is work in progress, feel free to contribute at https://github.com/MarcJHu
 
 TLS/DTLS
 - Use TLS/DTLS wherever possible. tac_plus-ng support certificate based authentication, but also TLS pre-shared keys
-- TLS only provides authentication. Use a (possibly and most likely custom) MAVIS backend for certificate validation.
+- TLS only provides authentication. Use a (possibly and most likely custom) MAVIS backend for certificate-based host details
 
 Pre-shared keys
 - Don't reuse RADIUS shared secrets or TACACS+ keys.
