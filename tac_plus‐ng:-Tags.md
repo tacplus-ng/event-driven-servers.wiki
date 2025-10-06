@@ -5,7 +5,7 @@ device demohost { tag = a,d,f }
 user demouser { tag = a,b,c member = readonly }
 
 ruleset {
-  rule { if (device.tag == user.tag) { if (group == readonly) profile = readonly permit }
+  rule { script { if (device.tag == user.tag) { if (group == readonly) profile = readonly permit } }
 }
 ````
 
