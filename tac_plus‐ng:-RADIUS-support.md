@@ -1,4 +1,4 @@
-**RADIUS PAP/CHAP/MSCHAPv1/MSCHAPv2** authentication support is available for various RADIUS transports (TCP, UDP, TLS, DTLS). This should be sufficient to grant administrative access to users on devices supporting RADIUS but not TACACS+.
+**RADIUS PAP/CHAP/MSCHAPv1/MSCHAPv2** authentication support is implemented for various RADIUS transports (TCP, UDP, TLS, DTLS). This should be sufficient to grant administrative access to users on devices supporting RADIUS but not TACACS+.
 
 See
 
