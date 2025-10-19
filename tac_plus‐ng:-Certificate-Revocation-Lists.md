@@ -1,0 +1,1 @@
+tac_plus-ng will not do any CRL or OCSP lookups by itself, but it can check for pre-existing locally-cached CRL results. For details, see [mavis_tacplus-ng_crl.pl](https://github.com/MarcJHuber/event-driven-servers/blob/master/mavis/perl/mavis_tacplus-ng_crl.pl).
