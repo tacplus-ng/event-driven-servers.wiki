@@ -14,6 +14,12 @@ MAVIS modules
 - In case of the LDAP backends, consider setting the LDAP_MEMBEROF_REGEX and LDAP_MEMBEROF_FILTER environment variables. Also, the LDAP_NESTED_MEMBEROF_DEPTH variable can be used to speed up searches by limiting the search depth.
 - The "groups" MAVIS module can filter groups too, but early filtering is preferable.
 
+Role-based access control
+- Think about your use cases, and implement matching profiles.
+- Use the external back-ends (I'd suggest the AD/LDAP ones) for user authentications and group/membership assignment.
+- Map group memberships to profiles.
+- Consider using tags. See the database demo configurations for details.
+
 Logging
 - Logging to syslog will give you better performance than logging to files.
 - The logging format isn't static, you can (and probably should) customize it.
