@@ -67,3 +67,4 @@ For Authorization and Accounting, the authen_method
 MUST be used.
 
 ***
+Actually, implementing this is more than straight forward and, well, would be a quick win.
