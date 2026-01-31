@@ -15,7 +15,7 @@ The master key can be specified at host or global level, and environment variabl
 Type 6 encryption is supported in _setenv_ assignments in **external** and **external-mt** MAVIS module context, too:
 
 ```
-    type6-key = "${MY_TYPE6_MASTER_KEY}" # "demo"
+    type6-key = "${MY_TYPE6_MASTER_KEY}" # environment variable MY_TYPE6_MASTER_KEY, set to "demo" for testing
     mavis module = external {
         ...
         setenv LDAP_PASSWD = "DWa[AI`YVfIEBP\A]\EIDBQ^HhVZhXAAB" # "password"
