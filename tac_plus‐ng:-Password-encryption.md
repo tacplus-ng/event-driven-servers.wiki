@@ -11,3 +11,13 @@ tac_plus-ng supports Cisco Type 6 encryption for passwords and keys (Cisco Type 
     }
 ```
 The master key can be specified at host or global level, and environment variables are fine, too.
+
+Type 6 encryption is supported in _setenv_ assignments in **external** and **external-mt** MAVIS module context, too:
+
+```
+    mavis module = external {
+        ...
+        setenv LDAP_PASSWD = "DWa[AI`YVfIEBP\A]\EIDBQ^HhVZhXAAB"
+        exec = /usr/local/lib/mavis/mavis_tacplus_ldap.pl
+    }
+```
