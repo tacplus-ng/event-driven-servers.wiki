@@ -9,3 +9,5 @@ tac_plus-ng supports IOS type 4, 5, 7, 8 and 9 passwords:
     #   password login = 4 "8dRFP1J9O6GAqxXpGW7e0ZKm5h2ssUShP3mvb.0eKic"
     }
 ```
+Check out [tac_plus-ng: Password encryption](https://github.com/MarcJHuber/event-driven-servers/wiki/tac_plus%E2%80%90ng:-Password-encryption) for details on type 6 support.
+
