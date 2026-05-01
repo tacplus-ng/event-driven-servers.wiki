@@ -23,3 +23,6 @@ Role-based access control
 Logging
 - Logging to syslog will give you better performance than logging to files.
 - The logging format isn't static, you can (and probably should) customize it.
+
+Scaling
+- You're likely to overestimate the number of concurrent TACACS+ connections required. Remember that actual connections are only required if someone is actually logged in. What's the size of your user base? How many devices will a user access, concurrently?
