@@ -24,6 +24,7 @@ The proposed solution to this issue is:
 A new authen_type value is required to support SSH PK authentication:
 
 `   TAC_PLUS_AUTHEN_TYPE_SSHKEY := 0x08`
+_EDIT: set to 0xf0 in current tac_plus-ng source to avoid conflicts with any upcoming standard._
 
 The "5.4.2. Common Authentication Flows" section of RFC8907 is augmented:
 
