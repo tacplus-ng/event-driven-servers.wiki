@@ -46,7 +46,7 @@ _EDIT: For MFA support, a two-packet exchange looks insufficient. Might be advis
 
 ## SSH public key format
 
-The public key format MUST be in RFC4716 format.
+The public key format MUST conform to RFC4716.
 
 ## SSH public key hash format
 
