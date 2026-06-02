@@ -42,7 +42,7 @@ The "5.4.2. Common Authentication Flows" section of RFC8907 is augmented:
 >    the SSH public hash. The TACACS+ client SHOULD match that key against
 >    the SSH key public key and permit access only if there's a match.
 
-_EDIT: For MFA support, a two-packet exchange looks insufficient. Might be advisable to add another round-trip, sort of START (sends hash to server) - REPLY (sends key to server) - CONTINUE (with a TAC_PLUS_CONTINUE_FLAG_AUTHPASSED flag set) - REPLY (PASS/FAIL, depending on the MFA result._
+_EDIT: For MFA support, a two-packet exchange looks insufficient. Might be advisable to add another round-trip, sort of START (sends hash to server) - REPLY (sends key to client) - CONTINUE (with a newly defined TAC_PLUS_CONTINUE_FLAG_AUTHPASSED flag set) - REPLY (PASS/FAIL, depending on the MFA result._
 
 ## SSH public key format
 
