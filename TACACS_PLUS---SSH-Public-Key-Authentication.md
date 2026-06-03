@@ -39,10 +39,10 @@ The "5.4.2. Common Authentication Flows" section of RFC8907 is augmented:
 >    contain the SSH client's SSH public hash (fingerprint).  The REPLY from
 >    the daemon MUST be either a PASS, FAIL or ERROR.  In case of a PASS,
 >    the data field of the response SHOULD contain the public key that matches
->    the SSH public hash. The TACACS+ client SHOULD match that key against
+>    the SSH public hash. The TACACS+ client MUST match that key against
 >    the SSH key public key and permit access only if there's a match.
 
-_EDIT: For MFA support, a two-packet exchange looks insufficient. Might be advisable to add another round-trip, sort of START (sends hash to server) - REPLY (sends key to client) - CONTINUE (with a newly defined TAC_PLUS_CONTINUE_FLAG_AUTHPASSED flag set) - REPLY (PASS/FAIL, depending on the MFA result._
+_EDIT: This can easily be extended to support MFA. The NAD will only receive the public key if MFA succeeds._
 
 ## SSH public key format
 
