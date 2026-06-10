@@ -1,3 +1,9 @@
+### Current thoughts:
+TACACS+ could be used as a a distribution point for SSH certificate authorities. The NAD could receive these SSH CAs from the TACACS+ server using a AUTHEN START/AUTHEN REPLY/AUTHEN CONTINUE/... sequence, and the NAD could even cache these SSH CAs to minimize communication overhead.
+
+The NAD should then ask the TACACS+ server whether a login with a NAD-validated CERT is valid, using some mechanism similar to the **OpenSSH** _AuthorizedPrinciapalsCommand_ directive. The TACACS+ server could even extend that to support (Push) MFA.
+
+### Older thoughts:
 First and foremost: No, SSH Certificate Authentication is currently not an option.
 
 A possible way to implement this would be based on implementing [RfC 7055: A GSS-API Mechanism for the Extensible Authentication Protocol](https://www.rfc-editor.org/rfc/rfc7055.html) for SSH, where SSHD would forward the SSH EAP packets to an EAP-capable TACACS+ server.
