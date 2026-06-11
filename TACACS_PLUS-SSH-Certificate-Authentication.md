@@ -1,3 +1,3 @@
 Certificate authentication (no matter whether X.509 or SSH certs) would happen locally on the NAD. The NAD should ask the TACACS+ server whether a login with a NAD-validated CERT is valid, using some mechanism similar to the **OpenSSH** _AuthorizedPrinciapalsCommand_ directive. The TACACS+ server could even extend that to support (Push) MFA.
 
-Feel free to have a look at *Page history* above for earlier thoughts.
+Feel free to have a look at the revisions for earlier thoughts.
