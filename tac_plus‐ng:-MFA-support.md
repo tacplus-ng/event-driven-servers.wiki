@@ -17,3 +17,4 @@ Also, this can be part of a `TACPROFILE` set by **MAVIS**.
 
 The distribution comes with at trivial MFA mock-up **MAVIS** module to demonstrate MFA functionality: [mavis_tacplus-ng-demo-mfa.pl](https://raw.githubusercontent.com/MarcJHuber/event-driven-servers/refs/heads/master/mavis/perl/mavis_tacplus-ng-demo-mfa.pl)
 
+In production, a multi-threaded **MAVIS** backend (suggestion: `radmavis-mt`) should be used.
