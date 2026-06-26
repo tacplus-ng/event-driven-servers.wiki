@@ -29,7 +29,7 @@ The "5.4.2. Common Authentication Flows" section of RFC8907 is augmented:
 >    Local Login
 >
 >    action = TAC_PLUS_AUTHEN_LOGIN
->    authen_type = TAC_PLUS_AUTHEN_TYPE_LOCAL  
+>    authen_type = TAC_PLUS_AUTHEN_TYPE_LOCAL
 >    minor_version = 0x1  
 >
 >    The entire exchange MUST consist of a single START packet and a single
