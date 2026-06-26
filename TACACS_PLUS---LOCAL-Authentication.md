@@ -4,7 +4,7 @@ formats that aren't covered by an RfC.
 
 Please note that this protocol extension is not a standard by itself. However,
 it suites RFC8907 with a minimum of changes, and the spec below is just about
-50 lines of text.
+20 lines of text.
 
 I grant the BCP78/BCP79 (or whatever is required) rights to the IETF and I'd appreciate if this approach
 would end up in an RfC.
