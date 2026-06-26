@@ -38,13 +38,14 @@ The "5.4.2. Common Authentication Flows" section of RFC8907 is augmented:
 >    REPLY. The START packet MUST contain a username. The REPLY from the daemon
 >    MUST be either a PASS, FAIL or ERROR.
 >    The daemon doesn't validate any user credentials. The only checking criteria
->    is the username, and the daemon may perform centralized permission checking
+>    is the username (as the user was already authenticated locally ba the Network
+>    Access Device), and the daemon may perform centralized permission checking
 >    or multi-factor authentication via MFA push.
 
 # Authorization and Accounting
 For Authorization and Accounting, the authen_method
 
-`   TAC_PLUS_AUTHEN_METH_TACACSPLUS`
+`   TAC_PLUS_AUTHEN_METH_LOCAL`
 
 MUST be used.
 
