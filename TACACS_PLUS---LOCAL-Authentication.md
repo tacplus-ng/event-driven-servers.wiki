@@ -1,6 +1,4 @@
-This is a logical extension of the current TACACS+ standard. This document
-isn't well-formatted, and there's likely an issue with referring OpenSSH
-formats that aren't covered by an RfC.
+This is a simple extension of the current TACACS+ standard.
 
 Please note that this protocol extension is not a standard by itself. However,
 it suites RFC8907 with a minimum of changes, and the spec below is just about
@@ -21,7 +19,7 @@ Alas, this approach doesn't scale as it lacks centralized management.
 
 The proposed solution to this issue is:
 
-A new authen_type value is required to support SSH PK authentication:
+A new authen_type value is required to support verifying NAD-local authentication:
 
 `   TAC_PLUS_AUTHEN_TYPE_LOCAL := 0x09`
 _EDIT: set to 0xf3 in current tac_plus-ng source to avoid conflicts with any upcoming standard._
