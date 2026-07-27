@@ -1,4 +1,4 @@
-Both MSCHAPv1 and MSCHAPv2 are supported. That's trivial if you supply clear-text passwords, but if you want to use your AD infrastructure as a backend using the SAMBA/winbind functionality via ntlm_auth is required. In that case, you'll need to use both `mavis_tacplus-ng_ntlmauth.pl` and `mavis_tacplus-ng_ldap.pl` (the first one for actually authenticating users, and the second one for authorization).
+Both MSCHAPv1 and MSCHAPv2 are supported if you're albe to supply clear-text passwords. If you want to use your AD infrastructure as a backend using the SAMBA/winbind functionality via ntlm_auth is required, and that will work with MSCHAPv1 only, as for now. You'll need to use both `mavis_tacplus-ng_ntlmauth.pl` and `mavis_tacplus-ng_ldap.pl` (the first one for actually authenticating users, and the second one for authorization).
 
 Plus, remember to set `ms-chap backend = mavis`.
 
