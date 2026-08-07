@@ -1,4 +1,4 @@
-Push-based _Multi-factor authentications_ is supported for all **tac_plus-ng** authentication methods (both TACACS+ and RADIUS). MFA requires a suitable **MAVIS** backend to be configured.
+Push-based _Multi-factor authentication_ is supported for all **tac_plus-ng** authentication methods (both TACACS+ and RADIUS). MFA requires a suitable **MAVIS** backend to be configured.
 
 MFA can be enabled on a per-user basis, like
 
