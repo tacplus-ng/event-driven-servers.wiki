@@ -71,3 +71,7 @@ MUST be used.
 
 ***
 Actually, implementing this is more than straight forward and, well, would be a quick win.
+
+This approach is suitable for Push-MFA, tool.
+
+Integration in OpenSSH is trivial. However, this may differ for proprietary SSH implementations like the ones found in Cisco IOS-XE.
