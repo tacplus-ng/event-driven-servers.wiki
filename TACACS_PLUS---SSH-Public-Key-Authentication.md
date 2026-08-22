@@ -44,6 +44,8 @@ The "5.4.2. Common Authentication Flows" section of RFC8907 is augmented:
 
 _EDIT: This can easily be extended to support MFA. The NAD will only receive the public key if MFA succeeds._
 
+_EDIT: In this scenario, the TACACS+ server validates the fingerprint, and the Device validates the actual SSH key. Should the session end right there, or should the Device tell the SSH server about the validation status and wait for a final confirmation from the server? Nota bene: I don't think this would match the OpenSSH flow._
+
 ## SSH public key format
 
 The public key format MUST conform to RFC4716.
@@ -72,6 +74,4 @@ MUST be used.
 ***
 Actually, implementing this is more than straight forward and, well, would be a quick win.
 
-This approach is suitable for Push-MFA, tool.
-
-Integration in OpenSSH is trivial. However, this may differ for proprietary SSH implementations like the ones found in Cisco IOS-XE.
+Integration in OpenSSH via `AuthorizedKeysCommand` is trivial. However, this may differ for proprietary SSH implementations like the ones found in Cisco IOS-XE.
