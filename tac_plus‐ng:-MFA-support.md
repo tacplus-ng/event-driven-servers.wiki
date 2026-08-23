@@ -32,6 +32,7 @@ profile demo {
     }
 }
 ```
+This can for example be used if you want to force MFA on users not authenticated via TACACS+ but locally on the device.
 
 The distribution comes with at trivial MFA mock-up **MAVIS** module to demonstrate MFA functionality: [mavis_tacplus-ng-demo-mfa.pl](https://raw.githubusercontent.com/MarcJHuber/event-driven-servers/refs/heads/master/mavis/perl/mavis_tacplus-ng-demo-mfa.pl)
 
