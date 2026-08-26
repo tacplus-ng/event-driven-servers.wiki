@@ -17,7 +17,7 @@ mfa = yes # or 'no', or 'mfa acl = ...'
 ```
 Also, this can be part of a `TACPROFILE` set by **MAVIS**.
 
-### Autnorization
+### Authorization
 If you want to use MFA for authorization, you can so by enabling it in profile script context. For example, for SHELL authorization:
 
 ```
